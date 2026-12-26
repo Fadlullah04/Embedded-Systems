@@ -1,0 +1,11 @@
+#include <stdint.h>
+
+//impleme
+
+void main(void)
+{
+	while(1)
+	{
+		HAL_GPIO_TogglePin(GPIOA, )
+	}
+}
