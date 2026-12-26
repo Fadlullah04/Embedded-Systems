@@ -1,8 +1,0 @@
-#include <stdio.h>
-
-int char_to_bin(void){
-
-	char num;
-	printf("The number %c is %i in binary", num, num);
-
-}
